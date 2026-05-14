@@ -1,0 +1,11 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#0F2E22"/>
+  <rect y="620" width="1600" height="380" fill="#1E4A38"/>
+  <ellipse cx="1220" cy="180" rx="130" ry="130" fill="#C97C3C" fill-opacity="0.85"/>
+  <path d="M0 620L220 500L430 590L710 460L960 570L1240 420L1600 560V1000H0V620Z" fill="#2B6A50"/>
+  <path d="M120 700H440L560 780H240L120 700Z" fill="#D8C3A5"/>
+  <circle cx="230" cy="810" r="54" fill="#0B231A"/>
+  <circle cx="490" cy="810" r="54" fill="#0B231A"/>
+  <text x="120" y="170" fill="#F5F1EA" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="600">204@>F8:;K</text>
+  <text x="120" y="230" fill="#F5F1EA" font-family="Inter, Arial, sans-serif" font-size="30" opacity="0.85">Placeholder scene</text>
+</svg>

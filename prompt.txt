@@ -1,0 +1,197 @@
+Вот готовый **production-grade prompt для Cursor**, заточенный под генерацию твоего premium cinematic лендинга:
+
+---
+
+# 🚀 CURSOR PROMPT (copy-paste)
+
+Ты — senior frontend engineer и motion designer уровня top digital studio (Apple / Awwwards-level).
+Создай production-ready landing page для premium resort Окунек Resort and Spa.
+
+## 🧭 Цель проекта
+
+Сайт должен продавать эмоцию:
+
+> “Премиальная перезагрузка на природе, где можно сбежать из города уже на выходные.”
+
+Основная цель — **онлайн-заявка на бронирование домика** (MVP без backend).
+
+---
+
+# 🧱 TECH STACK (обязательно использовать)
+
+* Next.js 15 (App Router)
+* TypeScript
+* TailwindCSS
+* Framer Motion
+* GSAP + ScrollTrigger
+* Lenis (smooth scroll)
+* shadcn/ui (форма бронирования)
+* Swiper.js (галереи)
+* lucide-react icons
+
+Deployment: Vercel-ready
+
+---
+
+# 🎬 DESIGN DIRECTION
+
+Style: **Premium Eco Resort + Cinematic Luxury**
+Inspiration: Apple landing pages + Aman Resorts + Nordic luxury hotels
+
+## Цвета:
+
+* deep forest green (#0F2E22)
+* warm sand (#D8C3A5)
+* soft off-white (#F5F1EA)
+* sunset accent (#C97C3C)
+
+## UI principles:
+
+* много воздуха (negative space)
+* крупная типографика
+* мягкие тени, glassmorphism
+* минималистичные карточки
+* premium micro-interactions
+
+---
+
+# 🎥 MOTION DESIGN (ОБЯЗАТЕЛЬНО)
+
+Использовать:
+
+* GSAP ScrollTrigger (главный motion engine)
+* Framer Motion (UI transitions)
+* Lenis smooth scroll
+
+## Анимационный стиль:
+
+* cinematic slow transitions
+* scroll-driven storytelling (каждая секция = сцена)
+* parallax layers (лес / вода / небо)
+* text reveal (split text animation)
+* fade + blur transitions между секциями
+* hover depth effects (subtle 3D feel)
+
+---
+
+# 🧭 STRUCTURE (лендинг как фильм)
+
+## 1. HERO (cinematic opening)
+
+* full-screen video (drone: река Обь, лес, закат)
+* slow zoom + parallax
+* overlay gradient
+* headline:
+  “Перезагрузка на берегу Оби”
+* subheadline:
+  “Премиальный отдых в природе в 2 часах от города”
+* CTA: “Забронировать домик”
+
+---
+
+## 2. IMMERSION IN NATURE
+
+* лес, вода, термы, тишина
+* scroll-based scene transitions
+* atmospheric text overlays
+
+---
+
+## 3. PREMIUM COMFORT
+
+* spa, ресторан, массаж, термальная зона
+* cards with glassmorphism
+* soft hover animations
+
+---
+
+## 4. ACTIVE EXPERIENCE
+
+* квадроциклы, эндуро, лошади, рыбалка, внедорожники
+* more dynamic motion
+* horizontal swiper gallery
+
+---
+
+## 5. EMOTIONAL SCENARIOS
+
+* семьи, пары, компании, корпоративы
+* scenario selection UI (no backend)
+* lifestyle photo storytelling
+
+---
+
+## 6. BOOKING SECTION (MVP FORM)
+
+Create UI-only booking form:
+
+* check-in date
+* check-out date
+* number of guests
+* type of stay:
+
+  * family
+  * romantic
+  * corporate
+  * active vacation
+* comment field
+
+Use shadcn/ui components.
+
+CTA: “Отправить заявку”
+
+---
+
+## 7. FINAL CTA SECTION
+
+* emotional closing cinematic background
+* repeated CTA
+* reassurance text:
+  “Мы свяжемся с вами в течение 15 минут”
+
+---
+
+# ⚙️ FUNCTIONAL REQUIREMENTS
+
+* fully responsive (mobile-first)
+* smooth scroll everywhere
+* optimized images (next/image)
+* reusable components architecture
+* clean folder structure:
+  /components
+  /sections
+  /lib
+  /hooks
+
+---
+
+# ⚡ PERFORMANCE
+
+* lazy load video
+* optimize animations (no jank)
+* avoid unnecessary re-renders
+* use requestAnimationFrame where needed
+
+---
+
+# 🎯 IMPORTANT
+
+Do NOT build a generic corporate website.
+
+This must feel like:
+
+> a premium cinematic resort experience, where every scroll feels like a scene in a film about escaping the city.
+
+Focus on:
+
+* emotion over information
+* atmosphere over density
+* conversion through immersion
+
+---
+
+Если хочешь дальше — я могу:
+
+* разложить это в **точную структуру файлов для Cursor (готовый scaffold)**
+* или сделать **готовые тексты (copywriting под каждый блок)**
+* или добавить **референс-анимации (GSAP timelines прямо под код)**

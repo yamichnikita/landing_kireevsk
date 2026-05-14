@@ -1,0 +1,201 @@
+PROMPTS FOR GENERATION
+Project: Kireevsk / Okunek Resort and Spa
+Style: Premium Eco Resort + Cinematic Luxury, Apple-like minimalism, Nordic mood, negative space, atmospheric light
+Color direction: deep forest green, warm sand, soft off-white, sunset accent
+Quality: photorealistic, high-end commercial resort photography/video, no logos, no watermarks, no text overlays
+
+========================
+GLOBAL GUIDELINES
+========================
+- Keep visual consistency across all assets: same grading, mood, lens language
+- Prefer natural light: sunrise/sunset, golden hour, blue hour
+- Avoid urban elements, crowds, visual noise
+- Composition: clean foreground-midground-background separation
+- Output must be suitable for premium landing page usage
+
+========================
+HERO VIDEO + POSTERS
+========================
+
+[public/video/hero-main.mp4]
+Prompt:
+"Cinematic drone shot above a premium eco resort near a wide Siberian river at sunset, pine forest, mist over water, slow elegant camera movement, tranquil luxury atmosphere, natural colors, high dynamic range, commercial resort ad style, photorealistic, 24fps, loop-friendly ending"
+Specs: 1920x1080, 10-15 sec, no audio, H.264, smooth motion, seamless-ish loop
+
+[public/video/hero-main-mobile.mp4]
+Prompt:
+"Vertical cinematic drone glide over pine forest and river shoreline, premium resort cabins hidden in nature, warm sunset light, calm atmospheric mood, photorealistic luxury travel campaign"
+Specs: 1080x1350 or 720x1280, 8-12 sec, no audio, optimized bitrate
+
+[public/images/hero-poster.webp]
+Prompt:
+"Hero frame of premium riverside eco resort at sunset, pine silhouettes, soft mist, cinematic composition, clean negative space for headline, ultra realistic luxury travel visual"
+Specs: 1920x1080, webp
+
+[public/images/hero-poster-mobile.webp]
+Prompt:
+"Vertical hero still of riverside forest resort at golden hour, elegant cinematic mood, enough clean area for text, premium eco hospitality visual"
+Specs: 1080x1350, webp
+
+========================
+IMMERSION IN NATURE
+========================
+
+[public/images/nature/nature-forest.webp]
+Prompt:
+"Serene pine forest path near luxury resort, soft morning haze, sun rays through trees, immersive nature retreat mood, photorealistic high-end editorial style"
+Specs: 1800x1200, webp
+
+[public/images/nature/nature-river.webp]
+Prompt:
+"Wide calm river embankment with untouched nature, premium weekend escape atmosphere, gentle wind ripples, cinematic color grading, photorealistic"
+Specs: 1800x1200, webp
+
+[public/images/nature/nature-thermal.webp]
+Prompt:
+"Outdoor thermal pool in forest setting at dusk, subtle steam, warm ambient lighting, premium spa retreat feel, elegant minimal composition, photorealistic"
+Specs: 1800x1200, webp
+
+[public/images/nature/nature-overlay-fog.png]
+Prompt:
+"Soft semi-transparent fog texture layer, organic cloud-like edges, neutral white-gray tones, no hard shapes, subtle cinematic atmosphere overlay"
+Specs: 1920x1080, PNG with alpha
+
+========================
+PREMIUM COMFORT
+========================
+
+[public/images/comfort/comfort-spa.webp]
+Prompt:
+"Minimal luxury spa interior with natural wood and stone, warm diffused light, premium wellness ambiance, clean architecture, photorealistic hospitality photography"
+Specs: 1800x1200, webp
+
+[public/images/comfort/comfort-restaurant.webp]
+Prompt:
+"Fine dining table setup in premium resort restaurant with nature view, warm candle-like light, elegant plating, intimate atmosphere, photorealistic"
+Specs: 1800x1200, webp
+
+[public/images/comfort/comfort-massage.webp]
+Prompt:
+"Luxury massage room in eco resort style, soft textiles, warm low-key lighting, calming premium wellness tone, photorealistic"
+Specs: 1800x1200, webp
+
+[public/textures/grain-soft.png]
+Prompt:
+"Very subtle film grain texture, soft and uniform, transparent-ready look, premium cinematic post-production overlay style"
+Specs: 1024x1024, PNG (or grayscale texture)
+
+========================
+ACTIVE EXPERIENCE
+========================
+
+[public/images/active/active-quad.webp]
+Prompt:
+"Premium adventure quad biking through forest trail near resort, dynamic but controlled motion, dust particles in sunset light, cinematic travel campaign, photorealistic"
+Specs: 1600x1000, webp
+
+[public/images/active/active-enduro.webp]
+Prompt:
+"Enduro motorcycle rider on natural off-road path in pine landscape, premium outdoor adventure tone, dramatic yet elegant composition, photorealistic"
+Specs: 1600x1000, webp
+
+[public/images/active/active-horse.webp]
+Prompt:
+"Horseback riding in open meadow near forest and river, calm premium countryside luxury vibe, golden-hour light, photorealistic"
+Specs: 1600x1000, webp
+
+[public/images/active/active-fishing.webp]
+Prompt:
+"Premium sport fishing moment on calm river at sunset, reflective water, quiet luxury atmosphere, cinematic composition, photorealistic"
+Specs: 1600x1000, webp
+
+========================
+EMOTIONAL SCENARIOS
+========================
+
+[public/images/scenarios/scenario-family.webp]
+Prompt:
+"Happy family at premium eco resort cabin terrace, warm evening light, authentic candid emotion, tasteful luxury without excess, photorealistic"
+Specs: 1800x1200, webp
+
+[public/images/scenarios/scenario-romantic.webp]
+Prompt:
+"Romantic couple in private spa retreat by forest, intimate cinematic lighting, premium weekend escape atmosphere, elegant and natural, photorealistic"
+Specs: 1800x1200, webp
+
+[public/images/scenarios/scenario-friends.webp]
+Prompt:
+"Group of friends enjoying stylish outdoor lounge near resort, relaxed premium vibe, natural smiles, sunset ambiance, photorealistic"
+Specs: 1800x1200, webp
+
+[public/images/scenarios/scenario-corporate.webp]
+Prompt:
+"Small corporate team retreat in nature, premium lodge terrace meeting with relaxed atmosphere, clean modern styling, photorealistic"
+Specs: 1800x1200, webp
+
+========================
+BOOKING SECTION
+========================
+
+[public/images/booking/booking-bg.webp]
+Prompt:
+"Calm textured nature background with forest and soft depth blur, premium eco-luxury tone, unobtrusive for form readability, photorealistic"
+Specs: 1920x1080, webp
+
+[public/icons/stay-family.svg]
+Prompt:
+"Minimal line icon representing family stay, rounded premium style, clean geometric strokes, no fill, consistent stroke width"
+Specs: SVG
+
+[public/icons/stay-romantic.svg]
+Prompt:
+"Minimal line icon representing romantic stay, elegant simple shape, premium hospitality style, consistent stroke"
+Specs: SVG
+
+[public/icons/stay-corporate.svg]
+Prompt:
+"Minimal line icon representing corporate retreat, clean modern line style, balanced proportions"
+Specs: SVG
+
+[public/icons/stay-active.svg]
+Prompt:
+"Minimal line icon representing active vacation, dynamic but simple line geometry, premium UI icon style"
+Specs: SVG
+
+========================
+FINAL CTA
+========================
+
+[public/images/final/final-cta-bg.webp]
+Prompt:
+"Emotional closing landscape: river, forest silhouettes, dramatic sunset sky, cinematic luxury retreat feeling, clean composition with central negative space, photorealistic"
+Specs: 1920x1080, webp
+
+[public/images/final/final-cta-vignette.png]
+Prompt:
+"Soft dark vignette overlay for text readability, transparent center-to-edges gradient, subtle cinematic finishing layer"
+Specs: 1920x1080, PNG with alpha
+
+========================
+BRAND + META
+========================
+
+[public/brand/logo-wordmark.svg]
+Prompt:
+"Minimal premium wordmark for 'Okunek Resort and Spa', modern serif-sans harmony, elegant spacing, monochrome, luxury hospitality identity"
+Specs: SVG
+
+[public/brand/favicon.ico]
+Prompt:
+"Simple premium monogram mark for resort brand, high contrast, recognizable at 16x16"
+Specs: ICO multi-size
+
+[public/brand/apple-touch-icon.png]
+Prompt:
+"Clean app icon with premium resort monogram on deep forest background, minimal luxury style"
+Specs: 180x180, PNG
+
+[public/images/og-cover.webp]
+Prompt:
+"Social cover image for premium eco resort landing page, cinematic river and forest mood, elegant negative space for title overlay, photorealistic"
+Specs: 1200x630, webp
